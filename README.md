@@ -1,16 +1,13 @@
-## Hi there 👋
+Hi there, I'm SleepTillAwake 👋
+I'm a developer and student at Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA), focusing on building robust applications and secure systems.
 
-<!--
-**izzulhilmanx1/izzulhilmanx1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🛠️ Tech Stack & Skills:
 
-Here are some ideas to get you started:
+Mobile Development: Flutter, Dart, Firebase
+Security & Theory: Cryptography, Network Security, Graph Theory & Discrete Math
+Systems Architecture: Data Flow Diagrams (DFD), Database Design
+🚀 Featured Work:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Developing full-stack mobile applications with integrated cloud services and secure authentication.
+Conducting technical analyses on cybersecurity incident trends and attack mechanisms.
+📫 Reach me at: [SleepTillAwake@gmail.com]
